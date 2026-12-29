@@ -1,9 +1,6 @@
 # Compara las exportaciones JSON de seguidores y seguidos de Instagram, 
 # generados por la exportacion del Accounts Center del mismo.
 
-# Uso sin ARGS: selector de archivos (Tkinter). 
-# Uso con ARGS: linea de comandos.
-
 import argparse
 import csv
 import json
