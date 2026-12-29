@@ -6,7 +6,14 @@ Información retornada:
 - Seguidores mutuos
 
 ## Indicaciones de Uso
-Requisitos previos:
+Clonar el repositorio 
+```bash
+git clone https://github.com/SaiasMadrid/Comparador-Seguidores-IG.git
+```
+O puede usar Code → Descargar ZIP, y descomprimirlo en su ubicacion de preferencia.
+
+
+### Requisitos previos:
 - Python 3.9 o superior
 - Solo para la interfaz gráfica: Tkinter y un entorno de escritorio
 
@@ -32,7 +39,7 @@ Idealmente, tener estos archivos en la misma carpeta que este programa.
 
 2. Ejecuta el programa
 
-En macOS y Linux usa python3 en lugar de python
+<i>En macOS y Linux usa python3 en lugar de python</i>
 
 ### Con interfaz gráfica (recomendado)
 ```bash
